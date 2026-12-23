@@ -20,7 +20,7 @@
   --bg2: #edeae2;
   --ink: #1c1917;
   --ink2: #57534e;
-  --ink3: #8a8480;
+  --ink3: #6b6560;
   --accent: #9b4523;
   --border: rgba(28,25,23,0.12);
   --serif: 'Crimson Pro', Georgia, serif;
@@ -41,8 +41,9 @@ body {
 /* TOP NAV */
 .top-nav {
   display: flex;
+  flex-wrap: wrap;
   justify-content: flex-end;
-  gap: 1.75rem;
+  gap: 0 1.75rem;
   margin-bottom: 56px;
   padding-bottom: 20px;
   border-bottom: 1px solid var(--border);
@@ -179,12 +180,7 @@ footer a:hover { color: var(--accent); }
 </head>
 <body>
 
-<nav class="top-nav">
-  <a href="index.html">Home</a>
-  <a href="index.html#research">Research</a>
-  <a href="index.html#teaching">Teaching</a>
-  <a href="personal.html" class="active">Personal</a>
-</nav>
+<nav class="top-nav"><a href="index.html">Home</a><a href="index.html#research">Research</a><a href="index.html#notes">Notes on AI</a><a href="index.html#teaching">Teaching</a><a href="index.html#contact">Contact</a><a href="personal.html" class="active">Personal</a></nav>
 
 <div class="page-header">
   <h1>Beyond the Research</h1>
