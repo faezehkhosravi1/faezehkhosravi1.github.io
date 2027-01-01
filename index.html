@@ -54,6 +54,23 @@ footer a { color:var(--ink3); text-decoration:none; } footer a:hover { color:var
 .btn:hover { background:#6f3018; color:#fff; }
 .contact-block { font-size:14px; color:var(--ink2); line-height:1.9; margin-bottom:16px; }
 @media (max-width:600px) { body { padding:32px 20px 60px; } .profile-photo-col { width:140px; flex:0 0 140px; } .profile-img { width:140px; height:170px; } .top-nav { gap:0 1.2rem; } }
+/* Notes on AI */
+#notes .sec-head {margin-bottom:10px;}
+#notes .series-title {font:400 1.7rem/1.2 var(--serif); letter-spacing:-.012em; color:var(--ink); text-wrap:balance;}
+#notes .series-intro {color:var(--ink3); font-size:13px; line-height:1.6; margin:7px 0 22px;}
+#notes .note-card {margin:0; display:grid; grid-template-columns:45px 1fr; align-items:baseline; padding:17px 0; border-top:1px solid var(--border);}
+#notes .note-card:last-child {padding-bottom:3px;}
+#notes .ordinal {font-family:var(--serif); color:var(--accent); font-size:1.35rem; font-weight:400; line-height:1;}
+#notes .paper-title {font-size:1.25rem; line-height:1.25; margin-bottom:6px; text-wrap:pretty;}
+#notes .paper-title a:hover {color:var(--accent); text-decoration:underline; text-underline-offset:3px;}
+#notes .paper-meta {font-size:12px; color:var(--ink3); margin:0 0 5px;}
+#notes .paper-abstract {font-size:13.8px; max-width:620px;}
+#notes .paper-abstract a {text-underline-offset:3px; white-space:nowrap;}
+#notes a:focus-visible {outline:2px solid var(--accent); outline-offset:3px;}
+@media(max-width:600px) {
+  #notes .note-card {grid-template-columns:35px 1fr;}
+  #notes .series-title {font-size:1.55rem;}
+}
 </style></head>
 <body>
 <nav class="top-nav"><a href="index.html" class="active">Home</a><a href="index.html#research">Research</a><a href="index.html#notes">Notes on AI</a><a href="index.html#teaching">Teaching</a><a href="index.html#contact">Contact</a><a href="personal.html">Personal</a></nav>
@@ -78,12 +95,34 @@ footer a { color:var(--ink3); text-decoration:none; } footer a:hover { color:var
 
 <section id="research"><div class="sec-head">Research</div><div class="paper"><div class="paper-title">Pricing Regulation and Health Insurance Coverage: Evidence from the ACA’s Gender Rating Ban</div><div class="paper-meta">Job Market Paper</div><p class="paper-abstract">Draft available upon request.</p></div><div class="paper"><div class="paper-title"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6537038" target="_blank" rel="noopener">Generative AI and Firm Hiring Demand: Evidence from Advanced and Developing Economies</a></div><div class="paper-meta">With Elaine M. Liu and Alex Bell · SSRN Working Paper · 2026<br>Presented at: IMF–OECD–PIIE–World Bank Conference on Labor Markets, AI, and Demography · APPAM Fall Research Conference · Southern Economic Association</div><p class="paper-abstract">We examine changes in global hiring demand following ChatGPT’s release, using 115.9 million employer job postings across approximately 200 economies and a continuous difference-in-differences design.</p></div><div class="paper"><div class="paper-title">Generative AI Exposure and Healthcare Hiring: Timing Evidence from Employer Job Postings</div><div class="paper-meta">Solo-authored · Work in progress · Dissertation chapter</div><p class="paper-abstract">Using a firm-state-occupation-quarter panel of U.S. healthcare job postings from 2018 to 2026, I estimate how generative AI affected healthcare hiring, separating post-ChatGPT changes from pandemic hiring dynamics and the 2022–2023 white-collar slowdown.</p></div><div class="paper"><div class="paper-title">Geographic Mobility and Smoking Behavior: Evidence from the PSID</div><div class="paper-meta">With Alex Bell · Work in progress · Dissertation chapter</div><p class="paper-abstract">We use restricted longitudinal data from the Panel Study of Income Dynamics to study how migration across local smoking environments affects individual smoking behavior.</p></div><div class="paper"><div class="paper-title">Health Insurance Pricing and Women’s Employment: Evidence from the ACA’s Small-Group Reforms</div><div class="paper-meta">With Lynn Mei Hua · Work in progress</div><p class="paper-abstract">We examine employment responses to ACA insurance pricing reforms.</p></div><div class="paper"><div class="paper-title">ACA Marketplace Enrollment and Affordability, 2025–2026</div><div class="paper-meta">Policy report · Draft available upon request</div><p class="paper-abstract">This report uses CMS Marketplace public-use data to document county-level enrollment changes, affordability trends and differences across income groups.</p></div></section>
 
-<section id="notes"><div class="sec-head">Notes on AI</div>
- <div class="paper note-card">
-  <div class="paper-title"><a href="ai-will-not-land-evenly.html">AI will not land evenly. Where it lands matters.</a></div>
-  <div class="paper-meta">December 2026</div>
-  <p class="paper-abstract">Which jobs AI changes is only half the question. A short note on why the places where those jobs are, and the institutions around them, matter just as much. <a href="ai-will-not-land-evenly.html">Read the note →</a></p>
- </div>
+<section id="notes" aria-labelledby="notes-heading">
+  <div class="sec-head" id="notes-heading">Notes on AI</div>
+  <h2 class="series-title">What Happens When AI Enters the Workplace?</h2>
+  <p class="series-intro">October–December 2026 · Three issues released together</p>
+  <div class="paper note-card">
+    <span class="ordinal" aria-hidden="true">01</span>
+    <div>
+      <div class="paper-meta">October 2026 issue</div>
+      <h3 class="paper-title"><a href="where-does-the-time-go.html">If AI Saves Us Time, Where Does That Time Go?</a></h3>
+      <p class="paper-abstract">If AI saved me an hour of data analysis today, I’d probably run another robustness check. Would that make me more productive? <a href="where-does-the-time-go.html" aria-label="Read note 1, If AI Saves Us Time, Where Does That Time Go?">Read the note →</a></p>
+    </div>
+  </div>
+  <div class="paper note-card">
+    <span class="ordinal" aria-hidden="true">02</span>
+    <div>
+      <div class="paper-meta">November 2026 issue</div>
+      <h3 class="paper-title"><a href="productivity-and-profits.html">Can AI Make Employees More Productive Without Making Their Employers More Profitable?</a></h3>
+      <p class="paper-abstract">I’d be delighted if an airline could rebook my flight in five minutes instead of forty. How much would that be worth to the airline? <a href="productivity-and-profits.html" aria-label="Read note 2, Can AI Make Employees More Productive Without Making Their Employers More Profitable?">Read the note →</a></p>
+    </div>
+  </div>
+  <div class="paper note-card">
+    <span class="ordinal" aria-hidden="true">03</span>
+    <div>
+      <div class="paper-meta">December 2026 issue</div>
+      <h3 class="paper-title"><a href="is-ai-worth-the-investment.html">How Do We Know Whether AI Is Worth the Investment?</a></h3>
+      <p class="paper-abstract">A support team spends $1,500 on AI and its overtime bill falls by $4,000. I’ve left out one detail that might change your mind about renewing. <a href="is-ai-worth-the-investment.html" aria-label="Read note 3, How Do We Know Whether AI Is Worth the Investment?">Read the note →</a></p>
+    </div>
+  </div>
 </section>
 
 <section id="teaching"><div class="sec-head">Teaching</div><div class="exp-row"><div><div class="exp-left">Instructor of Record — Principles of Microeconomics (ECON 2106)</div><div class="exp-sub">Georgia State University </div></div><div class="exp-right">Spring 2026</div></div><div class="exp-row"><div><div class="exp-left">Teaching Assistant — Intermediate Macroeconomics, Economic Development, Principles of Macroeconomics</div><div class="exp-sub">Georgia State University</div></div><div class="exp-right">2023–2026</div></div><div class="exp-row"><div><div class="exp-left">Teaching Assistant — Statistics I & II</div><div class="exp-sub">University of Mazandaran</div></div><div class="exp-right">Spring 2016</div></div></section>
